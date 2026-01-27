@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inputs</title>
+    <style>
+
+        .caja {
+            border-style: solid;
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+
+        .contenedorcito {
+            display: flex;
+            justify-content: space-between;
+        }
+    
+
+    </style>
+</head>
+<body>
+    
+    <div class="caja">
+        <div>
+            <label>Botones</label>
+        </div>
+        <input type="button" value="Agregar" id="btn-agregar">
+        <input type="button" value="Modificar" id="btn-modificar">
+        <input type="button" value="Eliminar" id="btn-eliminar">
+    </div>
+
+    <div class="caja">
+        <div>
+            <label for="">Tipo Checkbox</label>
+        </div>
+        <input type="checkbox">
+        <label for="">Vainilla</label>
+        <input type="checkbox">
+        <label for="">Coco</label>
+        <input type="checkbox">
+        <label for="">Banana Split</label>
+    </div>
+
+    <div class="caja">
+        <div>
+            <label for="txt-color">Tipo Color</label>
+        </div>
+        <input type="color" id="txt-color">
+    </div>
+
+    <div class="caja">
+        <div class="contenedorcito">
+
+            <div>
+                <div>
+                    <label for="txt-fecha">Tipo Fecha</label>
+                </div>
+                <input type="date" id="txt-fecha">
+            </div>
+            <!--  -->
+            <div>
+                <div>
+                    <label for="txt-fechahora">Tipo Fecha Hora</label>
+                </div>
+                <input type="datetime-local" id="txt-fechahora">
+            </div>
+            
+        </div>
+    </div>
+
+
+</body>
+</html>
