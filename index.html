@@ -10,40 +10,108 @@
     
     <div class="container">
         <h2 class="text-center">Formulario Registro de Personas</h2>
-        <div class="row">
-            <div class="col-md-6">
-                <div class="card">
-                    <div class="card-header bg-primary text-white">Datos Personales</div>
-                    <div class="card-body">
 
-                        <form method="post">
-                            <div class="mb-3 mt-3">
-                                <label for="txt-nombres" class="form-label">Nombres:</label>
-                                <input type="text" class="form-control" id="txt-nombres" placeholder="Ingrese nombres">
-                            </div>
-                            <div class="mb-3 mt-3">
-                                <label for="txt-apellidos" class="form-label">Apellidos:</label>
-                                <input type="text" class="form-control" id="txt-apellidos" placeholder="Ingrese apellidos">
-                            </div>
-                            <div class="row">
-                                <div class="col">
+        <div class="card">
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-header bg-primary text-white">Datos Personales</div>
+                            <div class="card-body">
+        
+                                <form method="post">
                                     <div class="mb-3 mt-3">
-                                        <label for="txt-edad" class="form-label">Edad:</label>
-                                        <input type="text" class="form-control" id="txt-edad" placeholder="Ingrese la edad">
+                                        <label for="txt-nombres" class="form-label">Nombres:</label>
+                                        <input type="text" class="form-control" id="txt-nombres" placeholder="Ingrese nombres">
                                     </div>
-                                </div>
-                                <div class="col"></div>
+                                    <div class="mb-3 mt-3">
+                                        <label for="txt-apellidos" class="form-label">Apellidos:</label>
+                                        <input type="text" class="form-control" id="txt-apellidos" placeholder="Ingrese apellidos">
+                                    </div>
+                                    <div class="row">
+                                        <div class="col">
+                                            <div class="mb-3 mt-3">
+                                                <label for="txt-edad" class="form-label">Edad:</label>
+                                                <input type="text" class="form-control" id="txt-edad" placeholder="Ingrese la edad">
+                                            </div>
+                                        </div>
+                                        <div class="col"></div>
+                                    </div>
+                                </form>
                             </div>
-                        </form>
-
+                        </div>
                     </div>
-                    <div class="card-footer">
-                        <button type="submit" class="btn btn-primary">Guardar</button>
-                        <button type="reset" class="btn btn-secondary">Limpiar</button>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-header bg-primary text-white">Mascota</div>
+                            <div class="card-body">
+        
+                                <form method="post">
+                                    <div class="row">
+                                        <div class="col-md-7">
+                                            <div class="mb-3 mt-3">
+                                                <label for="txt-nombre-mascota" class="form-label">Nombre de mascota:</label>
+                                                <input type="text" class="form-control" id="txt-nombre-mascota" placeholder="Ingrese nombres">
+                                            </div>
+                                            <div class="mb-3 mt-3">
+                                                <label for="txt-raza" class="form-label">Raza:</label>
+                                                <select class="form-select" id="txt-raza">
+                                                    <option>...</option>
+                                                    <option value="husky">Husky</option>
+                                                    <option value="pastor_aleman">Pastor Aleman</option>
+                                                    <option value="mestizo">Mestizo</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-5">
+                                            <div class="mb-3 mt-3">
+                                                <label for="txt-nombre-mascota" class="form-label">Sexo:</label>
+                                                <div class="form-check">
+                                                    <input type="radio" class="form-check-input" id="radio-m" name="optradio" value="m" checked>Masculino
+                                                    <label class="form-check-label" for="radio-m"></label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input type="radio" class="form-check-input" id="radio-f" name="optradio" value="f" checked>Femenino
+                                                    <label class="form-check-label" for="radio-f"></label>
+                                                </div>
+                                                <div class="form-check">
+                                                    <input type="radio" class="form-check-input" id="radio-i" name="optradio" value="i" checked>Indistinto
+                                                    <label class="form-check-label" for="radio-i"></label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-3">
+                                            <div class="mb-3 mt-3">
+                                                <label for="txt-edad" class="form-label">Edad:</label>
+                                                <input type="number" class="form-control" id="txt-edad" placeholder="Ingrese la edad">
+                                            </div>
+                                            <div class="mb-3 mt-3">
+                                                <label for="txt-peso" class="form-label">Peso:</label>
+                                                <input type="number" class="form-control" id="txt-peso" placeholder="Ingrese la peso">
+                                            </div>
+                                        </div>
+                                        <div class="col-md-9">
+                                            <label for="txt-descripcion">Descripcion:</label>
+                                            <textarea class="form-control" rows="6" id="txt-descripcion" style="resize: none;"></textarea>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
+            <div class="card-footer">
+                <div class="btn-group" role="group" aria-label="Basic example">
+                    <button type="submit" class="btn btn-primary">Guardar</button>
+                    <button type="reset" class="btn btn-secondary">Limpiar</button>
+                </div>
+            </div>
         </div>
+
+
     </div>
 
 
