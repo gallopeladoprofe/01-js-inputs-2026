@@ -18,23 +18,29 @@
 
                         <form method="post">
                             <div class="mb-3 mt-3">
-                                <label for="email" class="form-label">Email:</label>
-                                <input type="email" class="form-control" id="email" placeholder="Enter email" name="email">
+                                <label for="txt-nombres" class="form-label">Nombres:</label>
+                                <input type="text" class="form-control" id="txt-nombres" placeholder="Ingrese nombres">
                             </div>
-                            <div class="mb-3">
-                                <label for="pwd" class="form-label">Password:</label>
-                                <input type="password" class="form-control" id="pwd" placeholder="Enter password" name="pswd">
+                            <div class="mb-3 mt-3">
+                                <label for="txt-apellidos" class="form-label">Apellidos:</label>
+                                <input type="text" class="form-control" id="txt-apellidos" placeholder="Ingrese apellidos">
                             </div>
-                            <div class="form-check mb-3">
-                                <label class="form-check-label">
-                                    <input class="form-check-input" type="checkbox" name="remember"> Remember me
-                                </label>
+                            <div class="row">
+                                <div class="col">
+                                    <div class="mb-3 mt-3">
+                                        <label for="txt-edad" class="form-label">Edad:</label>
+                                        <input type="text" class="form-control" id="txt-edad" placeholder="Ingrese la edad">
+                                    </div>
+                                </div>
+                                <div class="col"></div>
                             </div>
-                            <button type="submit" class="btn btn-primary">Submit</button>
                         </form>
 
                     </div>
-                    <div class="card-footer">Footer</div>
+                    <div class="card-footer">
+                        <button type="submit" class="btn btn-primary">Guardar</button>
+                        <button type="reset" class="btn btn-secondary">Limpiar</button>
+                    </div>
                 </div>
             </div>
         </div>
